@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 10 10 10;
+  --muted: 245 245 245;
+  --muted-fg: 110 110 110;
+  --card: 255 255 255;
+  --border: 230 230 230;
+}
+
+html, body { height: 100%; }
+body { background: rgb(var(--bg)); color: rgb(var(--fg)); }
